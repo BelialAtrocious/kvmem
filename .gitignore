@@ -1,0 +1,13 @@
+# build output
+out/
+*.exe
+
+# logs / editor junk
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+*.pyc
