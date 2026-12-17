@@ -41,7 +41,7 @@ only exists while its tab is open.
 
 ## Quick start
 
-1. Build or download `KVMem.exe`.
+1. Build or download `KVMem-Manager.exe`.
 2. Put it in the **KVMem package root**, next to `START-HERE-CN.bat` / `START-HERE-EN.bat`
    (the client looks for `scripts/local-console.py`, `runtime/python/python.exe`,
    `ui/monitor/index.html`, `ui/dist/index.html`).
@@ -53,15 +53,15 @@ The browser launcher keeps working unchanged; both front ends can coexist.
 ## Build and test
 
 ```bat
-build.cmd                         :: -> out\KVMem.exe (windowsgui, trimmed)
+build.cmd                         :: -> out\KVMem-Manager.exe (windowsgui, trimmed)
 go test ./...                     :: console API decoding and port helpers
-out\KVMem.exe --self-test         :: struct layout, window, layout geometry, WebView2, tray
-out\KVMem.exe --render-shot a.png :: render one frame of the native chrome
-out\KVMem.exe --smoke             :: show → minimize → restore → tray → quit
-out\KVMem.exe --web-test a.png --console-url http://127.0.0.1:18500
+out\KVMem-Manager.exe --self-test         :: struct layout, window, layout geometry, WebView2, tray
+out\KVMem-Manager.exe --render-shot a.png :: render one frame of the native chrome
+out\KVMem-Manager.exe --smoke             :: show → minimize → restore → tray → quit
+out\KVMem-Manager.exe --web-test a.png --console-url http://127.0.0.1:18500
                                   :: console tab + F5 rebuild against testdata/fakeconsole
-out\KVMem.exe --page console      :: start on the console tab (screenshots/tests)
-out\KVMem.exe --version
+out\KVMem-Manager.exe --page console      :: start on the console tab (screenshots/tests)
+out\KVMem-Manager.exe --version
 ```
 
 `testdata/fakeconsole` is a stand-in console (status, snapshot, logs, a minimal

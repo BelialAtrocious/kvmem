@@ -26,10 +26,10 @@ Min P 和重复／存在／频率惩罚，这些输入禁用并注明原因。
 
 ## 安装和构建
 
-先停止模型和本地控制台，用安装包的 Python 安装扩展：
+先停止模型和本地控制台，用安装包的 Python 安装扩展。下面以当前安装目录 `C:\kvmem-v0.20.poly2` 为例，其他版本请替换为实际路径：
 
 ```bat
-C:\kvmem-v0.20.poly1\runtime\python\python.exe integration\install_backend.py C:\kvmem-v0.20.poly1
+C:\kvmem-v0.20.poly2\runtime\python\python.exe integration\install_backend.py C:\kvmem-v0.20.poly2
 build.cmd
 ```
 
@@ -43,7 +43,7 @@ build.cmd
 后端启动后运行：
 
 ```bat
-C:\kvmem-v0.20.poly1\runtime\python\python.exe integration\install_opencode.py
+C:\kvmem-v0.20.poly2\runtime\python\python.exe integration\install_opencode.py
 ```
 
 此脚本备份全局 `opencode.json`，添加 `kvmem/local` 和
@@ -59,9 +59,9 @@ C:\kvmem-v0.20.poly1\runtime\python\python.exe integration\install_opencode.py
 
 ```bat
 go test ./...
-C:\kvmem-v0.20.poly1\runtime\python\python.exe -m unittest discover -s integration -p "test_*.py" -v
+C:\kvmem-v0.20.poly2\runtime\python\python.exe -m unittest discover -s integration -p "test_*.py" -v
 out\KVMem-Manager.exe --self-test
-C:\kvmem-v0.20.poly1\runtime\python\python.exe integration\smoke_api.py
+C:\kvmem-v0.20.poly2\runtime\python\python.exe integration\smoke_api.py
 ```
 
 `smoke_api.py` 针对本机端口 18200 的 Inkling 测试实例，检查流式输出、思考档位和工具调用。

@@ -33,7 +33,7 @@
 
 ## 快速开始
 
-1. 构建或下载 `KVMem.exe`。
+1. 构建或下载 `KVMem-Manager.exe`。
 2. 放到 **KVMem 安装包根目录**，与 `START-HERE-CN.bat` / `START-HERE-EN.bat` 同级
    （客户端会查找 `scripts/local-console.py`、`runtime/python/python.exe`、`ui/monitor/index.html`、`ui/dist/index.html`）。
 3. 双击运行：会复用该安装正在运行的控制台，没有就自己拉起一个。
@@ -43,15 +43,15 @@
 ## 构建与测试
 
 ```bat
-build.cmd                         :: 产出 out\KVMem.exe（windowsgui、裁剪符号）
+build.cmd                         :: 产出 out\KVMem-Manager.exe（windowsgui、裁剪符号）
 go test ./...                     :: 接口解码与端口工具
-out\KVMem.exe --self-test         :: 结构体布局、窗口、布局几何、WebView2、托盘
-out\KVMem.exe --render-shot a.png :: 导出一帧原生界面
-out\KVMem.exe --smoke             :: 显示 → 最小化 → 还原 → 收托盘 → 退出
-out\KVMem.exe --web-test a.png --console-url http://127.0.0.1:18500
+out\KVMem-Manager.exe --self-test         :: 结构体布局、窗口、布局几何、WebView2、托盘
+out\KVMem-Manager.exe --render-shot a.png :: 导出一帧原生界面
+out\KVMem-Manager.exe --smoke             :: 显示 → 最小化 → 还原 → 收托盘 → 退出
+out\KVMem-Manager.exe --web-test a.png --console-url http://127.0.0.1:18500
                                   :: 控制台标签 + F5 重建（配合 testdata/fakeconsole）
-out\KVMem.exe --page console      :: 直接以控制台标签启动（截图/测试）
-out\KVMem.exe --version
+out\KVMem-Manager.exe --page console      :: 直接以控制台标签启动（截图/测试）
+out\KVMem-Manager.exe --version
 ```
 
 `testdata/fakeconsole` 是测试用假控制台（状态、快照、日志、最小 `/monitor/` 页面与 `/chat/view/`），

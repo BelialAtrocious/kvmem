@@ -1,5 +1,5 @@
 @echo off
-rem Build KVMem.exe with the Go toolchain (no third-party modules, no cgo).
+rem Build KVMem-Manager.exe with the Go toolchain (no third-party modules, no cgo).
 setlocal
 set "HERE=%~dp0"
 if "%CGO_ENABLED%"=="" set CGO_ENABLED=0
